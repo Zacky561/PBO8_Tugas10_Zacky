@@ -1,6 +1,14 @@
-public class Lingkaran extends Bentuk {
-    double r;
-    public Lingkaran(double r) { this.r = r; }
+public class Mobil extends Kendaraan {
+    String nama, jenis;
+
+    public Mobil(String model, String nama, String jenis) {
+        super(model);
+        this.nama = nama;
+        this.jenis = jenis;
+    }
+
     @Override
-    public double luas() { return Math.PI * r * r; }
+    public void informasi() {
+        System.out.println("Mobil: " + nama + ", Jenis: " + jenis + ", Model: " + model);
+    }
 }
